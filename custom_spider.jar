@@ -3,7 +3,7 @@
 <head>
 <meta content="width=device-width, initial-scale=1" name="viewport">
 <title>拒绝访问</title>
-<script nonce="tOod6T/5mxTv8zFScAttRQ==">
+<script nonce="JO7rJ2apixC3B3X1qFCEtg==">
 //<![CDATA[
 const root = document.documentElement;
 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -20,15 +20,15 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 
 //]]>
 </script>
-<link rel="stylesheet" href="/assets/errors-a1c2e03ae2dbcbb49783b997ab2dbc587e6b74571534d5d20ff2602bb44b4ed9.css" />
-<link rel="stylesheet" href="/assets/application-edee317bfdc531540d42ff5c4af753c4407d1d4bc5ff391c1aafbb6295ea3061.css" />
-<link rel="stylesheet" href="/assets/fonts-deb7ad1d55ca77c0172d8538d53442af63604ff490c74acc2859db295c125bdb.css" />
-<link rel="stylesheet" href="/assets/tailwind-5cb563a292bedb5c86cce427d1c02bb79731f038357749e07a3ec3efe01ad262.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/errors.381eb709.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/application.714fd7a9.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/fonts.cb977ab3.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/tailwind.01367c16.css" />
 </head>
 <body>
 <div class="page-container gl-@container/panel">
 <div class="holder">
-<img alt="拒绝访问" src="/assets/illustrations/error-401-5bd93bd6f763f1c5caa08d1df09cf1686b3cc62ace0689f71f53b8e115873099.svg" />
+<img alt="拒绝访问" src="/assets/illustrations/error-401-6dcf7256b83c5cd1372b24a5bcd021348a60d9186a01e5e7d4c7add861874648.svg" />
 <div class="gl-text-center">
 <h3>
 页面访问受限
@@ -53,7 +53,7 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 </div>
 
 </div>
-<script nonce="tOod6T/5mxTv8zFScAttRQ==">
+<script nonce="JO7rJ2apixC3B3X1qFCEtg==">
 //<![CDATA[
 (function(){
   var goBackElement = document.querySelector('.js-go-back');
