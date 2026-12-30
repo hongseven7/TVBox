@@ -3,7 +3,7 @@
 <head>
 <meta content="width=device-width, initial-scale=1" name="viewport">
 <title>拒绝访问</title>
-<script nonce="3A5xLD0+2Ear/InIEMiLhA==">
+<script nonce="NNudxfeinVSo8wc8ccwtGQ==">
 //<![CDATA[
 const root = document.documentElement;
 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -23,7 +23,7 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 <link rel="stylesheet" href="/assets/webpack/styles/errors.04b7f3d5.css" />
 <link rel="stylesheet" href="/assets/webpack/styles/application.69b6c6de.css" />
 <link rel="stylesheet" href="/assets/webpack/styles/fonts.cb977ab3.css" />
-<link rel="stylesheet" href="/assets/webpack/styles/tailwind.caf10717.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/tailwind.86fd4524.css" />
 </head>
 <body>
 <div class="page-container gl-@container/panel">
@@ -53,7 +53,7 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 </div>
 
 </div>
-<script nonce="3A5xLD0+2Ear/InIEMiLhA==">
+<script nonce="NNudxfeinVSo8wc8ccwtGQ==">
 //<![CDATA[
 (function(){
   var goBackElement = document.querySelector('.js-go-back');
